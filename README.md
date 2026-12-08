@@ -3,10 +3,13 @@
 How to make sure Imou (and Dahua) IP cameras **never reach the internet**, while still working normally on
 the local network (RTSP, ONVIF, NVR/Frigate, local configuration).
 
-Companion to **[imou-local-control](https://github.com/IFR-RFI/imou-local-control)**, a knowledge repository on
-how these cameras work and how to configure them by hand without ConfigTool, SmartPSS or the apps. That
-project covers the cameras themselves (disabling the cloud, local NTP, etc., see
-[LEARNINGS.md](https://github.com/IFR-RFI/imou-local-control/blob/main/docs/LEARNINGS.md)); this one covers the network side.
+## Related project
+
+**[imou-local-control](https://github.com/IFR-RFI/imou-local-control)** is the companion repository: a knowledge
+base on how these cameras work under the hood (DHIP, DVRIP, RTSP, ONVIF) and how to configure them **by hand**,
+locally, without ConfigTool, SmartPSS or the Imou/DMSS apps: disabling the cloud, local NTP, detection, PTZ…
+(see its [LEARNINGS.md](https://github.com/IFR-RFI/imou-local-control/blob/main/docs/LEARNINGS.md)). That project
+configures the cameras; this one makes sure they stay off the internet.
 
 ## Why "cloud off" in the camera is not enough
 
